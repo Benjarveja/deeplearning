@@ -1,0 +1,16 @@
+parámetro,val_accuracy
+"maxlen=100, conserva fin",0.8689
+"maxlen=200, conserva fin",0.8941
+"maxlen=300, conserva fin",0.9006
+"maxlen=400, conserva fin",0.9032
+"maxlen=600, conserva fin",0.9062
+"maxlen=100, conserva inicio",0.854
+"maxlen=200, conserva inicio",0.8911
+"maxlen=300, conserva inicio",0.9008
+"maxlen=400, conserva inicio",0.9044
+"maxlen=600, conserva inicio",0.907
+vocab=2000,0.8806
+vocab=5000,0.8933
+vocab=10000,0.8975
+vocab=20000,0.9044
+vocab=40000,0.9044

@@ -1,0 +1,5 @@
+modelo,tarea,pares/datos de test,accuracy,precision,recall,F1,parámetros,s/época
+CNN,Prenda (10 clases),10000,0.9208,0.9203,0.9208,0.9201,242218,30.0266
+LSTM ajustada (64 unidades),Sentimiento (2 clases),4959,0.8873,0.8683,0.914,0.8906,1321473,116.746
+"Transformer (2 bloques, 4 cabezas)",Sentimiento (2 clases),4959,0.8935,0.875,0.9192,0.8966,1380609,403.9227
+Fusión (concatenación),Prenda + sentimiento (20 clases),4959,0.8195,0.82,0.8196,0.8188,35476,1.0409

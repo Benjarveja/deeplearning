@@ -1,0 +1,6 @@
+modelo,accuracy,precision,recall,f1,parámetros,s/época,elegido
+RNN simple · 64 unidades · lr 1e-3,0.8268,0.8575,0.7855,0.8199,1296705,53.5087,
+LSTM · 64 unidades · lr 1e-3,0.876,0.906,0.8401,0.8718,1321473,112.5882,
+GRU · 64 unidades · lr 1e-3,0.877,0.8286,0.9518,0.8859,1313409,113.4099,
+LSTM · 64 unidades · lr 3e-4,0.8873,0.8683,0.914,0.8906,1321473,116.746,
+Transformer · 2 bloques · 4 cabezas · lr 1e-3,0.8935,0.875,0.9192,0.8966,1380609,403.9227,✔

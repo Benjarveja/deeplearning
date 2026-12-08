@@ -1,0 +1,4 @@
+variante,val_accuracy final,mejor val_accuracy,época del mejor,val_loss final,tiempo (s)
+Sin normalizar (0–255),0.894,0.895,4,0.2957,38.5602
+"Escalado [0, 1]",0.9057,0.9057,5,0.2615,35.357
+Estandarizado (z-score),0.9063,0.9063,5,0.2568,40.4203

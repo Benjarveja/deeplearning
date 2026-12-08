@@ -1,0 +1,6 @@
+,accuracy,precision,recall,F1,accuracy prenda,accuracy sentimiento,F1 sentimiento,desv. est. accuracy,elegido
+Solo imagen,0.4557,0.4567,0.4561,0.4095,0.9197,0.4958,0.4952,0.0038,
+Solo texto,0.0931,0.0822,0.0929,0.064,0.1014,0.8982,0.8991,0.0038,
+Concatenación,0.8195,0.82,0.8196,0.8188,0.9169,0.8948,0.8953,0.0019,✔
+Atención por modalidad,0.822,0.8223,0.8219,0.8216,0.9189,0.8952,0.8959,0.0022,
+Fusión tardía (sin entrenar),0.8213,0.8219,0.8211,0.8203,0.9197,0.8935,0.8966,0.0,
